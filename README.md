@@ -5,7 +5,7 @@
 
 ### About Me
 
-- Currently building: **[Biashara Chats](https://www.biasharachats.co.ke)** (WhatsApp Leads CRM), **[Shulio](https://shulio.com)** (School Management System), **[Bytenuru](https://bytenuru.com)** (Product Studio), **[Bytenuru ERP](https://www.bytenuru.com/erp)** (Erp system), ByteNuru's internal tooling  
+- Currently building: **[Biashara Chats](https://www.biasharachats.co.ke)** (WhatsApp Leads CRM), **[Shulio](https://shulio.com)** (School Management System), **[Bytenuru](https://bytenuru.com)** (Product Studio), **[NuruOne](https://www.bytenuru.com/erp)** (Erp system), ByteNuru's internal tooling  
 - Technologies I work with: **Flutter**, **Next.js**, **Postgresql**, **Go**, **Frappe**, **FastAPI**, **TailwindCSS**  
 - Exploring: **agentic AI**, **multi-tenant systems**, **Postgresql**, **design systems**  
 - Based in Kenya, building solutions for global users  
